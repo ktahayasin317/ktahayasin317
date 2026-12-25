@@ -8,17 +8,23 @@
 1540'ın İstanbul Boğazı'nda geçen açık dünya kaptanlık oyunu. 18 liman ve ada, ticaret, deniz savaşı, gezilebilir 3D bölgeler.
 `Godot 4.7` `GDScript` `Blender`
 
+**[⬇ Windows için indir](https://github.com/ktahayasin317/kaptanin-mirasi/releases/latest/download/KaptaninMirasi-v2.0.0-Windows.zip)** (69 MB)
+
 ![Kaptanın Mirası](https://raw.githubusercontent.com/ktahayasin317/kaptanin-mirasi/main/docs/screens/00_presentation.jpg)
 
 ### 🎯 [Cephe Hattı](https://github.com/ktahayasin317/cephe-hatti)
 Yerel ağda 12 oyuncuya kadar oynanan taktik nişancı. Botlar, tank, helikopter, beş sınıf ve bilet sistemi.
 `JavaScript` `Three.js` `Electron` `WebSocket`
 
+**[⬇ Windows için indir](https://github.com/ktahayasin317/cephe-hatti/releases/latest/download/CepheHatti-v2.0.0-Windows.zip)** (201 MB)
+
 ![Cephe Hattı](https://raw.githubusercontent.com/ktahayasin317/cephe-hatti/main/docs/screens/v2-01-menu.png)
 
 ### 🚢 [Son Vapur](https://github.com/ktahayasin317/son-vapur)
 Yılın son akşamında Boğaz'da geçen, üç farklı finali olan kısa hikâye oyunu.
 `Godot 4.7` `GDScript`
+
+**[⬇ Windows için indir](https://github.com/ktahayasin317/son-vapur/releases/latest/download/SonVapur-Windows.zip)** (54 MB)
 
 ![Son Vapur](https://raw.githubusercontent.com/ktahayasin317/son-vapur/main/docs/screens/00_presentation.jpg)
 
